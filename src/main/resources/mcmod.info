@@ -1,0 +1,12 @@
+[{
+  "modid": "fuelcanister",
+  "name": "Fuel Canister",
+  "version": "${mod_version}",
+  "mcversion": "1.12.2",
+  "description": "Store furnace fuel inside a portable canister and burn it from there.",
+  "authorList": ["Direwolf20-MC", "zzhalex233"],
+  "credits": "Based on the Fuel Canister from JustDireThings by Direwolf20-MC and its 1.12.2 backport by zzhalex233.",
+  "url": "",
+  "updateJSON": "",
+  "logoFile": ""
+}]

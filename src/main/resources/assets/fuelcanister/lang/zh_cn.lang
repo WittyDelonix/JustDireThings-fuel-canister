@@ -1,0 +1,6 @@
+item.fuelcanister.fuel_canister.name=燃料罐
+fuelcanister.amount.items=燃料量：%s
+fuelcanister.amount.items.stack=整组燃料量：%s
+fuelcanister.amount.ticks=燃烧时间（刻）：%s
+fuelcanister.amount.ticks.stack=整组燃烧时间（刻）：%s
+fuelcanister.shiftmoreinfo=按住Shift显示更多

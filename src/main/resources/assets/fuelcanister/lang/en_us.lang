@@ -1,0 +1,6 @@
+item.fuelcanister.fuel_canister.name=Fuel Canister
+fuelcanister.amount.items=Fuel Amount: %s
+fuelcanister.amount.items.stack=Stack Fuel Amount: %s
+fuelcanister.amount.ticks=Cook time (ticks): %s
+fuelcanister.amount.ticks.stack=Stack Cook time (ticks): %s
+fuelcanister.shiftmoreinfo=Hold Shift for details
